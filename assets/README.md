@@ -1,0 +1,1 @@
+Add dinosaur-transparent.webm and dinosaur-fallback.webp from Scuto-Vercel-Review-v2.zip to this folder. The HTML references these exact paths. The WebM is a VP9 alpha animation; the WebP is the still-image fallback.
