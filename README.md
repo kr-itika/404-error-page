@@ -1,30 +1,28 @@
-# 🦖 404 Error Page
+# SCUTO — Animated 404 Experience
 
-![Preview]<img width="1185" height="734" alt="Screenshot 2026-03-25 160105" src="https://github.com/user-attachments/assets/619df2bf-3187-4223-8695-ac6280a17372" />
+Current Scuto React + TypeScript + Vite source is synced on this branch.
 
-A creative and animated 404 error page designed using modern tools and visual storytelling...
+## Run locally
+```bash
+pnpm install
+pnpm dev
+```
 
-## 🎯 Overview
-This project showcases a visually engaging "Page Not Found" experience using a custom-designed animated character and interactive elements.
+## Production build
+```bash
+pnpm build
+```
 
-## 🛠️ Tools Used
-* Figma (UI Design)
-* Photoshop (Background editing)
-* Jitter (Animation)
-* AI Tools (Character & video generation)
+## Vercel
+- Framework: Vite
+- Root directory: repository root
+- Build command: `pnpm build`
+- Output directory: `dist`
 
-## ✨ Features
-* Animated 404 screen
-* Custom character design
-* Interactive and engaging UI
-* (Upcoming) Sound effects integration
+## Responsive viewport fitting
+The desktop design uses a 1512 × 982 reference artboard. Its shared scale factor is the smaller of the viewport-width and viewport-height ratios, so short laptop viewports scale the complete desktop composition down instead of clipping the top.
 
-## 🚀 Status
-🚧 Work in progress — final animated video with sound will be added soon.
+The original design styling, cloud layers, logo pieces, shadows, typography, animation timings, and foreground dinosaur layer are otherwise retained.
 
-## 🔗 Live Preview
-Coming soon
-
-## 📌 Author
-
-Kritikaaa
+## Media assets
+The full uploaded project archive includes the original raster assets, video and audio. They are supplied in the accompanying review ZIP because the GitHub connector available in this session can commit text files but cannot upload binary files directly. Copy the contents of `public/` from that ZIP into this repository before building. The app expects `public/assets/` and `public/dino-growl.mpeg`.
