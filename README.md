@@ -1,30 +1,26 @@
-# 🦖 404 Error Page
+# Scuto — Animated 404 Experience
 
-![Preview]<img width="1185" height="734" alt="Screenshot 2026-03-25 160105" src="https://github.com/user-attachments/assets/619df2bf-3187-4223-8695-ac6280a17372" />
+Responsive HTML/CSS/JavaScript implementation of the Scuto dinosaur-themed 404 page.
 
-A creative and animated 404 error page designed using modern tools and visual storytelling...
+## Run locally
+Run `python -m http.server 8000` in the project directory and open `http://localhost:8000`.
 
-## 🎯 Overview
-This project showcases a visually engaging "Page Not Found" experience using a custom-designed animated character and interactive elements.
+## Deploy to Vercel
+Import this repository into Vercel. Choose **Other** as the framework preset, leave the build command empty, and set the output directory to `.`.
 
-## 🛠️ Tools Used
-* Figma (UI Design)
-* Photoshop (Background editing)
-* Jitter (Animation)
-* AI Tools (Character & video generation)
+## Source files
+- `index.html` — page structure and accessible content.
+- `style.css` — desktop artboard proportions, responsive tablet/mobile reflow, layering and entrance animations.
+- `script.js` — transparent video playback and fallback handling.
+- `assets/dinosaur-transparent.webm` — keyed VP9 video with alpha (add the matching file from the review ZIP).
+- `assets/dinosaur-fallback.webp` — original transparent dinosaur still (add the matching file from the review ZIP).
 
-## ✨ Features
-* Animated 404 screen
-* Custom character design
-* Interactive and engaging UI
-* (Upcoming) Sound effects integration
+## Layout and animation
+The dinosaur is an independent foreground video layer above the large 404 lettering. Its shadow is a separate soft ellipse below the character. The header, 404, supporting copy and footer entrances are recreated with CSS; Jitter is not required to run the website. The supplied clip is mirrored to match the right-facing dinosaur in the reference composition.
 
-## 🚀 Status
-🚧 Work in progress — final animated video with sound will be added soon.
+Desktop keeps the 1512 × 982 artboard ratio and scales to fit the viewport. At tablet and phone widths the layout reflows vertically instead of shrinking the desktop canvas, with centered dinosaur placement and readable text/button sizing.
 
-## 🔗 Live Preview
-Coming soon
+## Asset note
+The review ZIP contains the transparent WebM and original transparent dinosaur fallback. Place both files in `assets/` before deploying. The current GitHub connector can commit the text source files but does not provide a binary-file upload operation for the video/image assets, so those two media files are supplied in the ZIP rather than committed here.
 
-## 📌 Author
-
-Kritikaaa
+The exact licensed Figma Hand font and original exported cloud image layers were not available as downloadable local assets in this build session. Kalam is used as a close web-font substitute and the sky/cloud treatment is CSS-based; swap in the original font and Figma exports when available for pixel-level matching.

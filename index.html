@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#6ad9f1">
+  <meta name="description" content="Scuto — a playful dinosaur-themed 404 page.">
+  <title>SCUTO — 404</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jaro:opsz@6..72&family=Kalam:wght@400;700&family=Roboto:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="scene" aria-label="Scuto 404 page">
+    <div class="clouds clouds-left" aria-hidden="true"></div><div class="clouds clouds-right" aria-hidden="true"></div>
+    <div class="ground-glow" aria-hidden="true"></div><div class="dino-shadow" aria-hidden="true"></div>
+    <header class="header enter-header">
+      <a class="brand" href="/" aria-label="Scuto home"><span class="brand-mark" aria-hidden="true"><i></i></span><span class="brand-name">SCUTO</span></a>
+      <a class="login" href="#" aria-label="Log in">Log in</a>
+    </header>
+    <div class="error-code enter-404" aria-label="404"><span class="four four-left">4</span><span class="zero">0</span><span class="four four-right">4</span></div>
+    <div class="dinosaur-layer" aria-label="Animated green dinosaur">
+      <video class="dinosaur-video" autoplay muted loop playsinline preload="auto" poster="assets/dinosaur-fallback.webp">
+        <source src="assets/dinosaur-transparent.webm" type="video/webm">
+      </video>
+      <img class="dinosaur-fallback" src="assets/dinosaur-fallback.webp" alt="Green plush dinosaur">
+    </div>
+    <section class="message" aria-label="Error message">
+      <h1 class="nom-nom enter-nom"><span>NOM NOM!!</span> <span>I</span> <span class="ate">ATE</span> <span>the</span> <span>internet...</span></h1>
+      <p class="supporting-copy enter-copy">I may have over-snacked a bit...Don’t worry! I’ll take you back</p>
+      <footer class="footer enter-footer"><a class="back-home" href="/"><span class="arrow-up" aria-hidden="true">↗</span>Back to home</a></footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
