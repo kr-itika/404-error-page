@@ -1,0 +1,30 @@
+@import 'tailwindcss';
+
+@font-face { font-family: 'Figma Hand:Bold'; src: url('https://static.figma.com/font/FigmaHand-Bold_2') format('woff2'); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Figma Hand:Regular'; src: url('https://static.figma.com/font/FigmaHand-Regular_2') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Jaro:Regular'; src: url('https://static.figma.com/font/Jaro_opsz__1') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Nunito:SemiBold'; src: url('https://static.figma.com/font/Nunito_wght__1') format('woff2'); font-style: normal; font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Roboto:SemiBold'; src: url('https://static.figma.com/font/Roboto_wdth_wght__3') format('woff2'); font-style: normal; font-weight: 600; font-display: swap; }
+
+@theme {
+  --font-scuto: 'Jaro:Regular', Impact, sans-serif;
+  --font-hand: 'Figma Hand:Regular', cursive;
+  --font-hand-bold: 'Figma Hand:Bold', cursive;
+  --font-copy: 'Nunito:SemiBold', sans-serif;
+  --font-message: 'Roboto:SemiBold', sans-serif;
+}
+
+@keyframes header-in { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes digits-in { from { opacity: 0; transform: scale(.74); } to { opacity: 1; transform: scale(1); } }
+@keyframes copy-in { from { clip-path: inset(-8px 100% -8px -8px); transform: translateY(7px); } 35% { transform: translateY(0); } to { clip-path: inset(-8px -8px -8px -8px); transform: translateY(0); } }
+@keyframes home-in { from { opacity: 0; transform: translateY(8px) scale(.94); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@keyframes cloud-right { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(calc(22 * var(--u)), calc(-9 * var(--u))); } }
+@keyframes cloud-left { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(calc(-28 * var(--u)), calc(7 * var(--u))); } }
+
+@layer base {
+  html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+  }
+}
